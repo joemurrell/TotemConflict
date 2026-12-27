@@ -25,3 +25,6 @@ Copy `TotemConflict.toc`, `TotemConflict.lua` and `TotemConflictIcon.tga` into `
 ## Known limitations
 - Forever hides some totem and buff data in combat, so detection there can be incomplete. The addon falls back to tracking your own casts, which can't tell if a totem was destroyed or recalled early.
 - Blizzard may block Say messages inside instances.
+
+## License
+MIT. See [LICENSE](LICENSE).

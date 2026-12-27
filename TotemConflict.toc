@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Totem Conflict
+## Notes: Alerts shamans when Flametongue Totem overrides (or is about to override) Windfury Totem. WoW Forever only.
+## Category: Combat
+## IconTexture: Interface\AddOns\TotemConflict\TotemConflictIcon.tga
+## Version: 0.3.0
+## SavedVariables: TotemConflictDB
+## AddonCompartmentFunc: TotemConflict_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: TotemConflict_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: TotemConflict_OnCompartmentLeave
+
+TotemConflict.lua

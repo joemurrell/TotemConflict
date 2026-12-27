@@ -2,6 +2,8 @@
 
 WoW Forever addon that warns Shamans when Flametongue Totem and Windfury Totem collide, so your melee don't quietly lose Windfury.
 
+**Download:** [TotemConflict on CurseForge](https://www.curseforge.com/wow/addons/totemconflict)
+
 ## Alerts when
 - You're about to cast Flametongue while Windfury is active
 - Both of your own Windfury and Flametongue totems are down

@@ -1,3 +1,5 @@
+<img src="docs/logo.png" alt="TotemConflict logo" width="128">
+
 # TotemConflict
 
 WoW Forever addon that warns Shamans when Flametongue Totem and Windfury Totem collide, so your melee don't quietly lose Windfury.
@@ -14,6 +16,9 @@ WoW Forever addon that warns Shamans when Flametongue Totem and Windfury Totem c
 - Optional announcements to Say, Party or Raid
 - Optional whisper to the shaman who overrode your Windfury, with an editable message
 - Options window, Settings menu page and Addon Compartment entry
+
+## Options
+<img src="docs/options.png" alt="TotemConflict options window" width="600">
 
 ## Install
 Copy `TotemConflict.toc`, `TotemConflict.lua` and `TotemConflictIcon.tga` into `World of Warcraft\_forever_\Interface\AddOns\TotemConflict\`, then restart the client.
